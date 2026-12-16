@@ -3,7 +3,7 @@ Lipika
 Lipika is a modern English ↔ Hindi Translator app built using Kotlin for Android.
 
 Features
-__
+____
 
 - English ↔ Hindi Translation
 - Voice Input Support
